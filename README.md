@@ -9,7 +9,6 @@ An AI-powered diagnostic assessment and mastery tracker for **any subject**: sof
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![CI](https://github.com/byteom/knowledge_scan/actions/workflows/ci.yml/badge.svg)](https://github.com/byteom/knowledge_scan/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![Local-first](https://img.shields.io/badge/data-local--first-6f42c1)](#your-data-stays-with-you)

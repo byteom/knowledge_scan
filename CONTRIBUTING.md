@@ -121,7 +121,7 @@ Explain *why* in the body when it isn't obvious.
 3. Run lint, type check, tests and build locally.
 4. Update documentation (`README.md`, this file) when behaviour or configuration changes.
 5. Open a PR using the template, link the issue it resolves, and add screenshots for UI changes (light and dark mode, plus mobile width).
-6. CI must pass. A maintainer will review; please respond to feedback or let us know if you need help.
+6. A maintainer will review; please respond to feedback or let us know if you need help.
 
 ## Reporting security issues
 
