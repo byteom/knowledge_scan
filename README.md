@@ -189,6 +189,7 @@ browser (React · Next.js App Router)            server (Next.js route handlers)
 
 ```
 app/
+  about/                    About / landing page
   page.tsx                  Overview dashboard
   assessments/new/          New assessment form
   assessments/[id]/         Preparation, exam, evaluation progress, report

@@ -9,6 +9,7 @@ import {
   ChartNoAxesColumn,
   CircleAlert,
   History,
+  Info,
   LayoutDashboard,
   Menu,
   Moon,
@@ -24,6 +25,7 @@ import { cn } from "@/lib/utils";
 import { JobRunner } from "@/components/job-runner";
 
 const NAV = [
+  { href: "/about", label: "About", icon: Info },
   { href: "/", label: "Overview", icon: LayoutDashboard },
   { href: "/assessments/new", label: "New Assessment", icon: Plus },
   { href: "/knowledge", label: "My Knowledge", icon: ChartNoAxesColumn },
