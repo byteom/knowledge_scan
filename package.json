@@ -10,7 +10,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:live": "LIVE=1 vitest run tests/live",
-    "test:e2e": "vitest run --config vitest.e2e.config.mts"
+    "test:e2e": "vitest run --config vitest.e2e.config.mts",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@monaco-editor/react": "^4.7.0",
@@ -43,5 +44,14 @@
     "tailwindcss": "4.3.3",
     "typescript": "^5",
     "vitest": "^5.1.2"
+  },
+  "description": "AI-powered diagnostic assessment and mastery tracker for any subject",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/byteom/knowledge_scan.git"
+  },
+  "engines": {
+    "node": ">=22.12"
   }
 }

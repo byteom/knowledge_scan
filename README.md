@@ -9,7 +9,9 @@ An AI-powered diagnostic assessment and mastery tracker for **any subject**: sof
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![Tests](https://img.shields.io/badge/tests-184_passing-2ea44f)](#testing)
+[![CI](https://github.com/byteom/knowledge_scan/actions/workflows/ci.yml/badge.svg)](https://github.com/byteom/knowledge_scan/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![Local-first](https://img.shields.io/badge/data-local--first-6f42c1)](#your-data-stays-with-you)
 [![AI providers](https://img.shields.io/badge/AI-Sarvam_·_Groq_·_OpenRouter-orange)](#ai-providers--bring-your-own-key)
 
@@ -34,6 +36,8 @@ Most quiz apps tell you a score. Knowledge Scan tells you **where your understan
 - [Testing](#testing)
 - [Deployment](#deployment)
 - [Limitations](#limitations)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Highlights
 
@@ -237,3 +241,14 @@ Knowledge Scan is a standard Next.js app (`npm run build && npm start`) and runs
 - Code answers are **reviewed statically** by the AI, never executed.
 - Scores, mastery levels and gap severities are **heuristics**, not validated psychometric measurements, and AI grading can be wrong — use re-evaluation, and treat results with thin evidence as indicative.
 - Data lives in one browser; use backup export/import to move it.
+
+## Contributing
+
+Contributions are welcome — bug reports, ideas, docs, prompts and code. Please read the [contributing guide](CONTRIBUTING.md) for setup, project structure, coding and testing guidelines, and follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+- Found a bug or have an idea? [Open an issue](https://github.com/byteom/knowledge_scan/issues/new/choose).
+- Found a security issue? Please report it privately — see [SECURITY.md](SECURITY.md).
+
+## License
+
+[MIT](LICENSE) © byteom

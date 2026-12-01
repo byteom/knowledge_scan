@@ -1,0 +1,64 @@
+name: Bug report
+description: Something isn't working as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please **never paste API keys** or private assessment content.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to …
+        2. Start an assessment on …
+        3. See error …
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Question generation
+        - Exam / answering
+        - Evaluation / scoring
+        - Report / charts
+        - Knowledge, gaps or revision
+        - Settings / providers / API keys
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: AI provider
+      options:
+        - Sarvam AI
+        - Groq
+        - OpenRouter
+        - Not related to AI
+  - type: input
+    id: model
+    attributes:
+      label: Model id (if relevant)
+      placeholder: e.g. glm5.3-flash, openai/gpt-oss-120b
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS
+      placeholder: e.g. Chrome 140 on macOS
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error messages or logs
+      description: Browser console or server output. Remove any keys or personal data.
+      render: shell
